@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "hotsmp.mcsh.gg",
-    "port": 15969,
+    "port": 25565,
     "version": "1.20.1",
     "try-creative": false
   },
